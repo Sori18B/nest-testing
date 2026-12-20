@@ -63,10 +63,7 @@ describe('PaginationDto', () => {
     const input = { limit: '10', page: '3' };
     const dto = plainToInstance(PaginationDto, input);
 
-    console.log(dto);
-
     const errors = await validate(dto);
-    console.log(errors);
 
     expect(errors.length).toBe(0);
 

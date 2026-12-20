@@ -41,10 +41,8 @@ describe('CreatePokemonDto', () => {
     dto.sprites = [123, 456] as unknown as string[]; // Invalid value
 
     const errors = await validate(dto);
-    console.log(errors);
 
     const spritesError = errors.find((error) => error.property === 'sprites');
-    console.log(spritesError);
     expect(spritesError).toBeDefined();
   });
 });
